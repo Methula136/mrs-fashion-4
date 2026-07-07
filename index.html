@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mrs. Fashion - Band</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loader"></div>
+        <p>Loading...</p>
+    </div>
+
+    <!-- Video Background Container -->
+    <div class="video-background-container">
+        <video 
+            id="backgroundVideo" 
+            class="video-background" 
+            autoplay 
+            muted 
+            loop
+            playsinline
+        >
+            <source src="Woman_walking_toward_camera_202607071852.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <!-- Brightness Fade Overlay -->
+        <div id="brightnessOverlay" class="brightness-overlay"></div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content-wrapper">
+        <header class="header">
+            <h1 id="bandName" class="band-name">Mrs. Fashion</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#music">Music</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <p class="tagline">Elevate Your Style</p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
